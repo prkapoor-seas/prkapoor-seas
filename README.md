@@ -26,7 +26,7 @@ I build applications that connect reliable software systems with data and machin
 | **[Leaf Disease Classification](https://github.com/prkapoor-seas/Leaf_Disease_Classification)** | Comparative deep learning experiments with pretrained and scratch-trained MobileNetV2, reproducible leaf-grouped data splits, model evaluation, and Grad-CAM. | Python, PyTorch, torchvision |
 | **[Yale Dining Planner](https://github.com/prkapoor-seas/yale-dining-planner)** | Interactive dining plan prototype with weekly scheduling, budget tracking, and an analytics dashboard. | React, Vite, JavaScript, CSS |
 | **[Connect Four AI Benchmark](https://github.com/prkapoor-seas/ConnectFour_MCTS_vs_Minimax)** | Comparative experiments measuring win rates and runtime across Monte Carlo tree search, minimax, and alpha-beta pruning. | Python, PyPy |
-| **[Pac-Tile Engine (public demo)](https://gameenginesfinalproject.netlify.app/)** | Team-built tile-based game engine demonstrated with Pacman, featuring a scene editor, component-based scripting, a game loop, and hierarchical transformations. | Game engine architecture, scene trees, scripting |
+| **[Pac-Tile Engine](https://github.com/prkapoor-seas/Pac-Tile-Engine)** | Team-built data-driven 2D game engine with a tilemap scene editor, component-based scripting, scene trees, and a [Pac-Man demonstration](https://gameenginesfinalproject.netlify.app/). | D, SDL3, DUB, JSON |
 
 ### Additional projects
 
